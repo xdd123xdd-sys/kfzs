@@ -22266,6 +22266,24 @@ abstract class L10n {
   /// **'修改版源码'**
   String get hubAboutModifiedSource;
 
+  /// No description provided for @hubAboutOfficialWebsite.
+  ///
+  /// In zh, this message translates to:
+  /// **'官网'**
+  String get hubAboutOfficialWebsite;
+
+  /// No description provided for @hubAboutWechat.
+  ///
+  /// In zh, this message translates to:
+  /// **'微信公众号与小程序'**
+  String get hubAboutWechat;
+
+  /// No description provided for @hubAboutContactAuthor.
+  ///
+  /// In zh, this message translates to:
+  /// **'联系作者'**
+  String get hubAboutContactAuthor;
+
   /// No description provided for @hubAboutWebsite.
   ///
   /// In zh, this message translates to:

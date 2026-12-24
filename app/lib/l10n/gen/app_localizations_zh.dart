@@ -12008,6 +12008,15 @@ class L10nZh extends L10n {
   String get hubAboutModifiedSource => '修改版源码';
 
   @override
+  String get hubAboutOfficialWebsite => '官网';
+
+  @override
+  String get hubAboutWechat => '微信公众号与小程序';
+
+  @override
+  String get hubAboutContactAuthor => '联系作者';
+
+  @override
   String get hubAboutWebsite => '个人网站';
 
   @override

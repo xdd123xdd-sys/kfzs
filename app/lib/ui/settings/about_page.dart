@@ -47,6 +47,28 @@ class AboutPage extends ConsumerWidget {
         SettingsSection(
           children: [
             SettingsTile(
+              key: const ValueKey('about-official-website'),
+              title: l10n.hubAboutOfficialWebsite,
+              subtitle: 'https://www.kongfenzhushou.cn/',
+              trailing: Icon(AppIcons.openExternal, size: 18, color: DshColors.of(context).textTertiary),
+              onTap: () => unawaited(_openAuthorLink(context, ref, Uri.parse('https://www.kongfenzhushou.cn/'))),
+            ),
+            InfoRow(label: l10n.hubAboutWechat, value: '空分助手'),
+            SettingsTile(
+              key: const ValueKey('about-contact-author'),
+              title: l10n.hubAboutContactAuthor,
+              subtitle: '微信咨询 hyb4511',
+              chevron: false,
+              onTap: () async {
+                await Clipboard.setData(const ClipboardData(text: 'hyb4511'));
+                if (context.mounted) {
+                  ScaffoldMessenger.maybeOf(context)?.showSnackBar(
+                    SnackBar(content: Text(l10n.shellBrowserUrlCopied)),
+                  );
+                }
+              },
+            ),
+            SettingsTile(
               spot: Spots.version,
               value: Text(version, style: AppType.tabular(theme.textTheme.bodyMedium!)),
             ),

@@ -471,6 +471,27 @@ Future<void> showAnswerModeSheet(BuildContext context) async {
 }
 
 Future<void> _answerImportExcel(BuildContext context) async {
+  final confirmed = await showDialog<bool>(
+    context: context,
+    builder: (dialog) => AlertDialog(
+      title: const Text('题库导入格式说明'),
+      scrollable: true,
+      content: const Text(
+        '1. 仅支持 .xlsx（Excel 工作簿），读取第一张工作表。\n'
+        '2. 第一行需包含表头：题干、答案；题型、解析、选项A～选项H 为可选列。\n'
+        '3. 题型填「单选题」或「判断题」；判断题答案可填 对/错、正确/错误、√/×。\n'
+        '4. 单选题答案填选项字母（A～H）；一行一题，题干或答案为空的行会被跳过。\n'
+        '5. 导入同名题库时按题干合并去重，已有题目会被新内容覆盖。\n\n'
+        '示例表头：题型 | 题干 | 选项A | 选项B | 选项C | 选项D | 答案 | 解析',
+        style: TextStyle(height: 1.55),
+      ),
+      actions: [
+        TextButton(onPressed: () => Navigator.pop(dialog, false), child: const Text('取消')),
+        FilledButton(onPressed: () => Navigator.pop(dialog, true), child: const Text('确认导入')),
+      ],
+    ),
+  );
+  if (confirmed != true || !context.mounted) return;
   final picked = await FilePicker.pickFile(
     type: FileType.custom,
     allowedExtensions: const ['xlsx'],

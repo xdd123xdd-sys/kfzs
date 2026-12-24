@@ -12665,6 +12665,15 @@ class L10nEn extends L10n {
   String get hubAboutModifiedSource => 'Modified source';
 
   @override
+  String get hubAboutOfficialWebsite => 'Official website';
+
+  @override
+  String get hubAboutWechat => 'WeChat Official Account & Mini Program';
+
+  @override
+  String get hubAboutContactAuthor => 'Contact author';
+
+  @override
   String get hubAboutWebsite => 'Personal website';
 
   @override

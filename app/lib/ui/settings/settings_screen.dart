@@ -143,14 +143,15 @@ class SettingsScreen extends ConsumerWidget {
     final page = AppPage.list(
       title: l10n.hubSettingsTitle,
       children: [
-        Padding(
-          padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
-          child: SearchCapsuleButton(
-            key: const ValueKey('settings-search'),
-            hint: l10n.searchSettingsHint,
-            onTap: () => Navigator.of(context).push(SettingsSearchPage.route()),
-          ),
-        ),
+        // TODO: 搜索设置已临时禁用，恢复时取消注释下面代码
+        // Padding(
+        //   padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
+        //   child: SearchCapsuleButton(
+        //     key: const ValueKey('settings-search'),
+        //     hint: l10n.searchSettingsHint,
+        //     onTap: () => Navigator.of(context).push(SettingsSearchPage.route()),
+        //   ),
+        // ),
                 // SettingsOverview card removed: account info now shown in drawer bottom.
         // TODO: 鲸屿功能已临时禁用，恢复时取消注释下面一行
         // if (slim.shows(SlimFeature.whaleIsland)) const WhaleIslandSettingsBanner(),
