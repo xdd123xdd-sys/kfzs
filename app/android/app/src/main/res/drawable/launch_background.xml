@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launch window background (Android 8–11; 12+ shows the system splash instead, and some ROMs
+     still show this window there): the Mist Glass page gradient (night variant via values-night)
+     with the app icon centered, so the user sees something while the Flutter engine loads. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:endColor="@color/launch_background_bottom"
+                android:startColor="@color/launch_background_top"
+                android:type="linear" />
+        </shape>
+    </item>
+    <!-- icon removed -->
+    <!-- <item
+        android:gravity="center"
+        android:drawable="@mipmap/ic_launcher_foreground" /> -->
+</layer-list>

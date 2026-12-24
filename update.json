@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "version": "1.0.4",
+  "tag": "v1.0.4",
+  "title": "空分助手 v1.0.4",
+  "notes": "初始版本",
+  "assets": {
+    "arm64": {
+      "name": "dshkfzs.apk",
+      "url": "https://kongfenzhushou.cn/app/dshkfzs.apk",
+      "sha256": "382DCDB1D90B68F2B3B3B34345596301507945E0CE2DA5E239F1B1BCF1A19248"
+    }
+  }
+}

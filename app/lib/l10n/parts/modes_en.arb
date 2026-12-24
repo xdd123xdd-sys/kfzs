@@ -1,0 +1,9 @@
+{
+  "modeSheetTitle": "Mode",
+  "modeKeyTooltip": "Switch mode",
+  "modeWork": "Work",
+  "modeWorkSubtitle": "Get things done with 空分助手",
+  "modeCompanionShort": "Companion",
+  "modeTavernSubtitle": "Import a character card and start a story",
+  "modeStartup": "Open on launch"
+}
