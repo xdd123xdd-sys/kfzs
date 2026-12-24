@@ -2,6 +2,10 @@
   <b>简体中文</b> · <a href="README.en.md">English</a>
 </p>
 
+> **修改版声明（AGPL-3.0 §5a）**：本仓库是 [空分助手（ccch1mneyyy/dsh-go）](https://github.com/ccch1mneyyy/dsh-go) 的修改版，最近修改日期：2026-12-24。对应源码地址：<https://github.com/xdd123xdd-sys/kfzs>。
+>
+> 主要修改：新增答案库/行业问答与悬浮投影、自动连点器、会议纪要、倒班日历、Experts 专家选择；预装随记/知识库/PPT/周目标插件并内置对应工作台；调整启动页标语、部分界面入口，并将更新/分享/社区等仓库地址指向本仓库。许可证仍为 [AGPL-3.0](LICENSE)，上游版权、第三方许可与原作者归属见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)、[ASSETS.md](ASSETS.md) 及 App「关于」页。
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-zh-dark.webp">

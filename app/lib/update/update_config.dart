@@ -19,7 +19,7 @@
 library;
 
 /// GitHub repository the releases live in.
-const updateRepo = 'xdd123xdd-sys/shiyan'; // 本分支仓库地址
+const updateRepo = 'xdd123xdd-sys/kfzs'; // 本修改版源码与发布仓库
 
 /// `releases/latest` of the REST API: tag, notes, assets with sizes and
 /// SHA-256 digests. Unauthenticated: 60 requests per hour per IP.

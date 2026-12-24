@@ -54,7 +54,7 @@ abstract final class AppInfo {
 
   /// This distribution is a modified version of the upstream project: the date
   /// the modifications were made, shown beside the licence (AGPL-3.0 §5a).
-  static const modifiedAt = '2026-12-14';
+  static const modifiedAt = '2026-12-24';
 
   /// Corresponding Source of this modified version (AGPL-3.0 §6/§13).
   static const modifiedSourceUrl = 'https://github.com/xdd123xdd-sys/kfzs';

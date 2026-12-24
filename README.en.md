@@ -2,6 +2,10 @@
   <a href="README.md">简体中文</a> · <b>English</b>
 </p>
 
+> **Modified version notice (AGPL-3.0 §5a)**: This repository is a modified version of [空分助手 (ccch1mneyyy/dsh-go)](https://github.com/ccch1mneyyy/dsh-go). Last modified: 2026-12-24. Corresponding source: <https://github.com/xdd123xdd-sys/kfzs>.
+>
+> Main changes: added the answer bank / industry Q&A page with its floating projection, the auto clicker, meeting minutes, shift calendar, and the expert picker; bundled the preinstalled notes / knowledge / PPT / weekly-goal plugins with their workbenches; adjusted the splash slogan, some UI entries, and repository links used for updates / sharing / community. The license remains [AGPL-3.0](LICENSE); upstream copyright, third-party notices, and original author attribution are kept in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), [ASSETS.md](ASSETS.md), and the in-app About page.
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-en-dark.webp">
